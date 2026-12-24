@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:영국 여성소설상
+BEGIN:VEVENT
+UID:womens-prize-day-20270617@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:영국 여성소설상
+DESCRIPTION:https://womensprize.com/prizes/womens-prize-for-fiction/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

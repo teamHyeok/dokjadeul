@@ -13,4 +13,14 @@ DESCRIPTION:https://bungakushinko.or.jp/award/naoki/\n날짜는 바뀔
  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:naoki-day-20270714@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:나오키상
+DESCRIPTION:https://bungakushinko.or.jp/award/naoki/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

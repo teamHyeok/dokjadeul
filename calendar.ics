@@ -29,8 +29,28 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:접수 마감: 숲속동화문학회 어린이 독후감 대회
-DESCRIPTION:https://cafe.daum.net/chorokiya\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+DESCRIPTION:https://m.cafe.daum.net/chorokiya/eB5/510\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:newbery-caldecott-day-20270125@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:뉴베리상·칼데콧상
+DESCRIPTION:https://www.ala.org/ala-youth-media-awards\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nbcc-day-20270325@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:전미도서비평가협회상
+DESCRIPTION:https://www.bookcritics.org/awards/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54,6 +74,37 @@ DESCRIPTION:https://www.hontai.or.jp/\n날짜는 바뀔 수 있어요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cheongju-day-20270417@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:청주독서대전
+DESCRIPTION:https://library.cheongju.go.kr/lib/front/index.php?g_page=hap
+ pycj&m_page=happycj01\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dublin-day-20270520@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:더블린 문학상
+DESCRIPTION:https://dublinliteraryaward.ie/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:griffin-day-20270602@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:그리핀 시문학상
+DESCRIPTION:https://griffinpoetryprize.com/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sibf-day-20270616@reading.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270616
@@ -61,6 +112,56 @@ DTEND;VALUE=DATE:20270621
 SUMMARY:서울국제도서전
 DESCRIPTION:https://sibf.kr/62/109\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:womens-prize-day-20270617@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:영국 여성소설상
+DESCRIPTION:https://womensprize.com/prizes/womens-prize-for-fiction/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carnegie-day-20270622@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:카네기상
+DESCRIPTION:https://carnegies.co.uk/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:akutagawa-day-20270714@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:아쿠타가와상
+DESCRIPTION:https://bungakushinko.or.jp/award/akutagawa/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naoki-day-20270714@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:나오키상
+DESCRIPTION:https://bungakushinko.or.jp/award/naoki/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:korea-reading-fair-day-20270924@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:대한민국 독서대전
+DESCRIPTION:https://korearf.kpipa.or.kr/sym/mnu/mpm/EgovMainMenuHome.do\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

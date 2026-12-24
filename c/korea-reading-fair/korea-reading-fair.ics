@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대한민국 독서대전
+BEGIN:VEVENT
+UID:korea-reading-fair-day-20270924@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:대한민국 독서대전
+DESCRIPTION:https://korearf.kpipa.or.kr/sym/mnu/mpm/EgovMainMenuHome.do\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청주독서대전
+BEGIN:VEVENT
+UID:cheongju-day-20270417@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:청주독서대전
+DESCRIPTION:https://library.cheongju.go.kr/lib/front/index.php?g_page=hap
+ pycj&m_page=happycj01\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
