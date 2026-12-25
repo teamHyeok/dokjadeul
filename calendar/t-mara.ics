@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:독자들 독서마라톤 코스와 신청 기간 비교
+BEGIN:VEVENT
+UID:jeonju-marathon-open-20270101@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:신청 시작: 전주시 독서마라톤
+DESCRIPTION:https://lib.jeonju.go.kr/marathon/index.jeonju\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anseong-marathon-open-20270102@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:신청 시작: 안성시 독서마라톤
+DESCRIPTION:https://www.anseong.go.kr/library/contents.do?mId=0308010000\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yongin-marathon-open-20270102@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:신청 시작: 용인시 독서마라톤
+DESCRIPTION:https://lib.yongin.go.kr/intro/menu/10076/contents/40328/cont
+ ents.do\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anseong-marathon-close-20270930@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:신청 마감: 안성시 독서마라톤
+DESCRIPTION:https://www.anseong.go.kr/library/contents.do?mId=0308010000\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yongin-marathon-close-20270930@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:신청 마감: 용인시 독서마라톤
+DESCRIPTION:https://lib.yongin.go.kr/intro/menu/10076/contents/40328/cont
+ ents.do\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jeonju-marathon-close-20271031@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:신청 마감: 전주시 독서마라톤
+DESCRIPTION:https://lib.jeonju.go.kr/marathon/index.jeonju\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
