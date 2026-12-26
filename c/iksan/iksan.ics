@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:익산시 한권의 책 전국 독후감 공모전
+BEGIN:VEVENT
+UID:iksan-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:익산 독후감 공모전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.1에 접수를 시작했어요.\nhttps
+ ://lib.iksan.go.kr/main/contents.do?idx=5055\n정리한 쪽: https://dok
+ jadeul.com/c/iksan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:익산 독후감 공모전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

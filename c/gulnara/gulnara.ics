@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:글나라 독서감상문대회
+BEGIN:VEVENT
+UID:gulnara-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:글나라 독서감상문대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.1에 접수를 시작했어요.\nhttp:
+ //www.gulnara.net/?zsect=contest&zapp=introduce&zact=index&pknv=99\n정
+ 리한 쪽: https://dokjadeul.com/c/gulnara/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:글나라 독서감상문대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,52 +5,57 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:독자들 일본 문학상 발표일과 수상작
 BEGIN:VEVENT
 UID:akutagawa-day-20270120@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:아쿠타가와상
 DESCRIPTION:https://bungakushinko.or.jp/award/akutagawa/\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://dokjadeul.com/c/akutagawa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:naoki-day-20270120@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:나오키상
 DESCRIPTION:https://bungakushinko.or.jp/award/naoki/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /dokjadeul.com/c/naoki/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hontai-day-20270407@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:일본 서점대상
 DESCRIPTION:https://www.hontai.or.jp/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://dokjadeul.com/
+ c/hontai/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:akutagawa-day-20270714@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:아쿠타가와상
 DESCRIPTION:https://bungakushinko.or.jp/award/akutagawa/\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://dokjadeul.com/c/akutagawa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:naoki-day-20270714@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:나오키상
 DESCRIPTION:https://bungakushinko.or.jp/award/naoki/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /dokjadeul.com/c/naoki/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

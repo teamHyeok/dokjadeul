@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울야외도서관
+BEGIN:VEVENT
+UID:seoul-outdoor-library-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:서울야외도서관 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.23에 열렸어요.\nhttps://seouloutd
+ oorlibrary.kr\n정리한 쪽: https://dokjadeul.com/c/seoul-outdoor-libr
+ ary/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울야외도서관 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

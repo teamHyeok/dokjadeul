@@ -5,18 +5,25 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:숲속동화문학회 어린이 독후감 대회
 BEGIN:VEVENT
 UID:forest-tale-close-20270120@reading.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTAMP:20261226T000000Z
+DTSTART:20270120T070000Z
+DTEND:20270120T073000Z
 SUMMARY:접수 마감: 숲속동화문학회 어린이 독후감 대회
-DESCRIPTION:https://m.cafe.daum.net/chorokiya/eB5/510\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:https://book.cap89.com/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://dokjadeul.com/c/f
+ orest-tale/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 숲속동화문학회 어린이 독후감 대
  회
-TRIGGER:-PT14H
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 숲속동화문학회 어린이 독후감 대
+ 회
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 END:VCALENDAR

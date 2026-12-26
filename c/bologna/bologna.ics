@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:볼로냐 아동도서전
 DESCRIPTION:https://www.bolognachildrensbookfair.com/en/home/878.html\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://dokjadeul.com/c/bologna/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:볼로냐 아동도서전
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:볼로냐 아동도서전

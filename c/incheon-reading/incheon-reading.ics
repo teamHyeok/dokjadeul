@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:인천 독서대전
+BEGIN:VEVENT
+UID:incheon-reading-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:인천 독서대전 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.9.19에 열렸어요.\nhttps://www.inche
+ on.go.kr/incheon_rf/IB010201\n정리한 쪽: https://dokjadeul.com/c/inc
+ heon-reading/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:인천 독서대전 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

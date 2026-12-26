@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:이천 읽는 사람 전국 공모전
+BEGIN:VEVENT
+UID:icheon-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:이천 읽는 사람 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.10.1에 접수를 시작했어요.\nhttp
+ s://www.icheonlib.go.kr/bbs/list/23\n정리한 쪽: https://dokjadeul.co
+ m/c/icheon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:이천 읽는 사람 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

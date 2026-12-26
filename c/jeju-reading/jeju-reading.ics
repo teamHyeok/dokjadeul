@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:제주독서대전
+BEGIN:VEVENT
+UID:jeju-reading-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:제주독서대전 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.10.24에 열렸어요.\nhttps://www.jeju
+ .go.kr/lib/open/notice.htm?page=2&act=view&seq=2036410\n정리한 쪽: h
+ ttps://dokjadeul.com/c/jeju-reading/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:제주독서대전 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

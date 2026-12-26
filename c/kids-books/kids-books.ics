@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국 어린이 독후감대회
+BEGIN:VEVENT
+UID:kids-books-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:전국 어린이 독후감대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.1에 접수를 시작했어요.\nhttps
+ ://cafe.naver.com/cheknoa/8690\n정리한 쪽: https://dokjadeul.com/c/k
+ ids-books/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전국 어린이 독후감대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

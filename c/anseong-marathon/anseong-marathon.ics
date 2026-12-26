@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:신청 시작: 안성시 독서마라톤
 DESCRIPTION:https://www.anseong.go.kr/library/contents.do?mId=0308010000\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://dokjadeul.com/c/anseong-marathon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:신청 마감: 안성시 독서마라톤
 DESCRIPTION:https://www.anseong.go.kr/library/contents.do?mId=0308010000\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://dokjadeul.com/c/anseong-marathon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 안성시 독서마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: 안성시 독서마라톤

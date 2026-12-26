@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전주국제그림책도서전
+BEGIN:VEVENT
+UID:jeonju-picturebook-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:전주국제그림책도서전 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.10.2에 열렸어요.\nhttps://jipf.jeon
+ ju.go.kr/main/idx\n정리한 쪽: https://dokjadeul.com/c/jeonju-picture
+ book/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전주국제그림책도서전 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:광양시 올해의 책 독후감 공모전
+BEGIN:VEVENT
+UID:gwangyang-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:광양 올해의 책 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.20에 접수를 시작했어요.\nhttp
+ s://gwangyang.go.kr/kor/board.es?mid=a11001000000&bid=0001&list_no=20211
+ 5&act=view\n정리한 쪽: https://dokjadeul.com/c/gwangyang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:광양 올해의 책 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

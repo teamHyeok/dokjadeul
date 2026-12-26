@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:안양시 올해의 책 북튜브·서평 공모전
+BEGIN:VEVENT
+UID:anyang-booktube-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:안양 북튜브·서평 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.9.8에 접수를 시작했어요.\nhttps
+ ://lib.anyang.go.kr/intro/index.do\n정리한 쪽: https://dokjadeul.com
+ /c/anyang-booktube/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안양 북튜브·서평 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

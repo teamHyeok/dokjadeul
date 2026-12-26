@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:함양연암문화제 독후감 공모
+BEGIN:VEVENT
+UID:hamyang-yeonam-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:연암 독후감 공모 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.1에 접수를 시작했어요.\nhttps
+ ://www.hygn.go.kr/00429/00543/00547.web?gcode=1001&idx=946370&amode=view
+ \n정리한 쪽: https://dokjadeul.com/c/hamyang-yeonam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:연암 독후감 공모 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

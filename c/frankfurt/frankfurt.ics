@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271011
 SUMMARY:프랑크푸르트 도서전
 DESCRIPTION:https://www.buchmesse.de/en/visit\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://dokjad
+ eul.com/c/frankfurt/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:프랑크푸르트 도서전
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:프랑크푸르트 도서전

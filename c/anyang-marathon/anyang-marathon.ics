@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:안양시민 독서마라톤
+BEGIN:VEVENT
+UID:anyang-marathon-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:안양시민 독서마라톤 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.4에 신청을 시작했어요.\nhttps
+ ://lib.anyang.go.kr/marathon/index.do\n정리한 쪽: https://dokjadeul.
+ com/c/anyang-marathon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안양시민 독서마라톤 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

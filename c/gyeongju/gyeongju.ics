@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:경주를 읽다 독후감 공모전
+BEGIN:VEVENT
+UID:gyeongju-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:경주를 읽다 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.7에 접수를 시작했어요.\nhttps
+ ://library.gyeongju.go.kr/?page_id=culture_12\n정리한 쪽: https://do
+ kjadeul.com/c/gyeongju/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경주를 읽다 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:안데르센상
+BEGIN:VEVENT
+UID:andersen-look-2028@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20280208
+DTEND;VALUE=DATE:20280209
+SUMMARY:안데르센상 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2024.4.8에 열렸어요.\nhttps://www.ibby.o
+ rg/awards-activities/awards-honours/hans-christian-andersen-award/hans-c
+ hristian-andersen-awards-2026\n정리한 쪽: https://dokjadeul.com/c/an
+ dersen/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안데르센상 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

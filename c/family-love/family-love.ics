@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:가족사랑 독서감상문 대회
+BEGIN:VEVENT
+UID:family-love-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:가족사랑 독서감상문 대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.2.21에 접수를 시작했어요.\nhttp
+ s://readingnet.or.kr/%EB%8F%85%EC%84%9C%EB%8C%80%ED%9A%8C\n정리한 쪽
+ : https://dokjadeul.com/c/family-love/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:가족사랑 독서감상문 대회 접수 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

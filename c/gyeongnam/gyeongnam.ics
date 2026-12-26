@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:경남의 책 전국 독후감 공모전
+BEGIN:VEVENT
+UID:gyeongnam-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:경남의 책 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.10에 접수를 시작했어요.\nhttp
+ s://lib.gyeongnam.go.kr/board/list.lib?boardId=BBS_0000016&menuCd=DOM_00
+ 0000205024003007&contentsSid=707\n정리한 쪽: https://dokjadeul.com/c
+ /gyeongnam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경남의 책 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

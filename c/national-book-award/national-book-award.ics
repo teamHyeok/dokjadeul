@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전미도서상 소설 부문
+BEGIN:VEVENT
+UID:national-book-award-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:전미도서상 소설 부문 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.11.18에 열렸어요.\nhttps://www.kirk
+ usreviews.com/news-and-features/articles/winners-of-the-2026-national-bo
+ ok-awards-revealed/\n정리한 쪽: https://dokjadeul.com/c/national-boo
+ k-award/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전미도서상 소설 부문 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울와우북페스티벌
+BEGIN:VEVENT
+UID:wowbook-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:서울와우북페스티벌 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.10.16에 열렸어요.\nhttp://wowlab.or
+ .kr/wowbook-festival/2026-wowfestival/\n정리한 쪽: https://dokjadeul
+ .com/c/wowbook/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울와우북페스티벌 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:우주리뷰상
+BEGIN:VEVENT
+UID:woozoo-review-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:우주리뷰상 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.7.1에 접수를 시작했어요.\nhttps
+ ://www.aladin.co.kr/events/wevent.aspx?EventId=289265\n정리한 쪽: ht
+ tps://dokjadeul.com/c/woozoo-review/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:우주리뷰상 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

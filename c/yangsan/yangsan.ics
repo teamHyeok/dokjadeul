@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:양산시 어린이 독후감 공모전
+BEGIN:VEVENT
+UID:yangsan-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:양산 어린이 독후감 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.1에 접수를 시작했어요.\nhttps
+ ://lib.yangsan.go.kr/YS/apply/contest.do?idx=103060100\n정리한 쪽: h
+ ttps://dokjadeul.com/c/yangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:양산 어린이 독후감 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

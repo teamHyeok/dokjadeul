@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:샤롯데 독서미술대전
+BEGIN:VEVENT
+UID:charlotte-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:샤롯데 독서미술대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.11에 접수를 시작했어요.\nhttp
+ s://lottefoundation.or.kr/notice/58\n정리한 쪽: https://dokjadeul.co
+ m/c/charlotte/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:샤롯데 독서미술대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

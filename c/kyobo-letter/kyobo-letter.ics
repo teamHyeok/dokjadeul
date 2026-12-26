@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:책갈피 독서편지 공모전
+BEGIN:VEVENT
+UID:kyobo-letter-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:책갈피 독서편지 공모전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.28에 접수를 시작했어요.\nhttp
+ s://chamsaram.org/sub365.html?html=cham_book_2026_2.html&sc=sc4\n정리
+ 한 쪽: https://dokjadeul.com/c/kyobo-letter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:책갈피 독서편지 공모전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

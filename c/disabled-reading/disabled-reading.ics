@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:장애인 독후활동 대회
+BEGIN:VEVENT
+UID:disabled-reading-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:장애인 독후활동 대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.24에 접수를 시작했어요.\nhttp
+ s://nld.go.kr/home/noticeDetail.do?seq=965&tcnt=754&rn=1&page=1&boardGb=
+ ALL&searchGb=all&searchword=&menu=menu_05_03_01&low=N\n정리한 쪽: ht
+ tps://dokjadeul.com/c/disabled-reading/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:장애인 독후활동 대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

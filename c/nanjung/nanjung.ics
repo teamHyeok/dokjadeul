@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:난중일기 독후감 공모전
+BEGIN:VEVENT
+UID:nanjung-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:난중일기 독후감 공모전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.17에 접수를 시작했어요.\nhttp
+ s://hcs.khs.go.kr/cop/bbs/selectBoardList.do?bbsId=BBSMSTR_1073&mn=HCS_0
+ 5_03\n정리한 쪽: https://dokjadeul.com/c/nanjung/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:난중일기 독후감 공모전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

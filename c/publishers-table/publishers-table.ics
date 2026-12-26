@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울 퍼블리셔스 테이블
+BEGIN:VEVENT
+UID:publishers-table-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:서울 퍼블리셔스 테이블 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.9.11에 열렸어요.\nhttps://www.nl.go
+ .kr/NL/contents/N50607000000.do\n정리한 쪽: https://dokjadeul.com/c/
+ publishers-table/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울 퍼블리셔스 테이블 새 날짜 나왔는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

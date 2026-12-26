@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:천안예총 전국 독후감 공모
+BEGIN:VEVENT
+UID:cheonan-art-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:천안예총 독후감 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.11에 접수를 시작했어요.\nhttp
+ ://www.cheonanart.co.kr/board_DDKo40/887\n정리한 쪽: https://dokjade
+ ul.com/c/cheonan-art/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:천안예총 독후감 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

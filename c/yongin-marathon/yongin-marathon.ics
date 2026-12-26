@@ -11,7 +11,7 @@ DTEND;VALUE=DATE:20270103
 SUMMARY:신청 시작: 용인시 독서마라톤
 DESCRIPTION:https://lib.yongin.go.kr/intro/menu/10076/contents/40328/cont
  ents.do\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://dokjadeul.com/c/yongin-marathon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,8 +27,13 @@ DTEND;VALUE=DATE:20271001
 SUMMARY:신청 마감: 용인시 독서마라톤
 DESCRIPTION:https://lib.yongin.go.kr/intro/menu/10076/contents/40328/cont
  ents.do\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://dokjadeul.com/c/yongin-marathon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신청 마감: 용인시 독서마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:신청 마감: 용인시 독서마라톤

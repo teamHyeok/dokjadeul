@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:흥남철수·거제평화문학상
+BEGIN:VEVENT
+UID:geoje-peace-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:흥남철수·거제평화문학상 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.1에 접수를 시작했어요.\nhttps
+ ://www.geojenews.co.kr/news/articleList.html?sc_serial_code=SRN13&view_t
+ ype=sm\n정리한 쪽: https://dokjadeul.com/c/geoje-peace/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:흥남철수·거제평화문학상 접수 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,52 +5,57 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:독자들 해외 도서전과 아트북페어 일정
 BEGIN:VEVENT
 UID:tokyo-art-book-day-20270121@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270201
 SUMMARY:도쿄 아트북페어
 DESCRIPTION:https://tokyoartbookfair.com/\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://dokjadeul.co
+ m/c/tokyo-art-book/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taipei-day-20270216@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270222
 SUMMARY:타이베이 국제도서전
 DESCRIPTION:https://www.tibe.org.tw/en/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://dokjadeul.com/
+ c/taipei/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:london-day-20270316@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270319
 SUMMARY:런던도서전
 DESCRIPTION:https://www.londonbookfair.co.uk/en-gb/visit.html\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://dokjadeul.com/c/london/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bologna-day-20270405@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:볼로냐 아동도서전
 DESCRIPTION:https://www.bolognachildrensbookfair.com/en/home/878.html\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://dokjadeul.com/c/bologna/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:frankfurt-day-20271006@reading.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271011
 SUMMARY:프랑크푸르트 도서전
 DESCRIPTION:https://www.buchmesse.de/en/visit\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://dokjad
+ eul.com/c/frankfurt/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

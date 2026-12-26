@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:용인시 전국 독서감상문 대회
+BEGIN:VEVENT
+UID:yongin-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:용인 독서감상문 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.10에 접수를 시작했어요.\nhttp
+ s://lib.yongin.go.kr/intro/menu/10078/contents/41261/contents.do\n정리
+ 한 쪽: https://dokjadeul.com/c/yongin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:용인 독서감상문 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

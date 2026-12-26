@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:모빌리티인문학 서평 공모전
+BEGIN:VEVENT
+UID:mobility-review-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:모빌리티 서평 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.22에 접수를 시작했어요.\nhttp
+ s://www.konkuk.ac.kr/bbs/konkuk/240/1175958/artclView.do?layout=unknown\
+ n정리한 쪽: https://dokjadeul.com/c/mobility-review/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:모빌리티 서평 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:자유기업원 독후감 대회
+BEGIN:VEVENT
+UID:cfe-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:자유기업원 독후감 대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.15에 접수를 시작했어요.\nhttp
+ s://www.cfe.org/bbs/bbsList.php?cid=reading_contest\n정리한 쪽: http
+ s://dokjadeul.com/c/cfe/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:자유기업원 독후감 대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

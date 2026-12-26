@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:광명시 올해의 책 독후감 공모전
+BEGIN:VEVENT
+UID:gwangmyeong-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:광명 올해의 책 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.14에 접수를 시작했어요.\nhtt
+ ps://gmlib.gm.go.kr/front/index.php?g_page=open&m_page=open01&page=1&bb_
+ code=10gu0530q3d0dfb&view=read&wd=85&bvLib=85\n정리한 쪽: https://do
+ kjadeul.com/c/gwangmyeong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:광명 올해의 책 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:정읍 한 권의 책 독후감 공모전
+BEGIN:VEVENT
+UID:jeongeup-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:정읍 한 권의 책 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.24에 접수를 시작했어요.\nhttp
+ s://lib.jeongeup.go.kr/main/contents.do?PID=0315\n정리한 쪽: https:/
+ /dokjadeul.com/c/jeongeup/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:정읍 한 권의 책 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

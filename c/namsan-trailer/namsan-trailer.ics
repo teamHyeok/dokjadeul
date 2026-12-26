@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:남산도서관 북트레일러 공모전
+BEGIN:VEVENT
+UID:namsan-trailer-look-2027@reading.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:남산 북트레일러 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.1에 접수를 시작했어요.\nhttps
+ ://nslib.sen.go.kr/nslib/board/view.do?menu_idx=25&manage_idx=428&board_
+ idx=1741329\n정리한 쪽: https://dokjadeul.com/c/namsan-trailer/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남산 북트레일러 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

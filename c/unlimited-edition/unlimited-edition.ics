@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:언리미티드 에디션
+BEGIN:VEVENT
+UID:unlimited-edition-look-2027@reading.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:언리미티드 에디션 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.11.6에 열렸어요.\nhttps://unlimited
+ -edition.org\n정리한 쪽: https://dokjadeul.com/c/unlimited-edition/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:언리미티드 에디션 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
